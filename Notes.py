@@ -97,6 +97,13 @@ print(variable_24.imag)
 
 
 # ----------------------------------
+# -- LAS f-Strings -- #
+# ----------------------------------# 
+# Las f-strings (formatted string literals) son una forma de insertar valores de variables dentro de cadenas de texto.
+
+
+
+# ----------------------------------
 # -- FUNCIONES-- #
 # ----------------------------------# 
 variable_25 = "Hola mundo"
