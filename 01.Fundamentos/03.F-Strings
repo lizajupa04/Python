@@ -1,0 +1,49 @@
+# ==========================================
+#                LAS f-STRINGS
+# ==========================================
+# Las f-strings (formatted string literals) permiten insertar valores de
+# variables y expresiones directamente dentro de cadenas de texto.
+# Ventaja: Facilitan la lectura y convierten números a texto automáticamente.
+
+# ------------------------------------------
+# 1. SINTAXIS BÁSICA
+# ------------------------------------------
+nombre_completo = "Liza Palomino"
+edad = 32
+
+mensaje = f"Su nombre es {nombre_completo} y tiene {edad} años."
+print(mensaje)
+
+
+# ------------------------------------------
+# 2. FORMATEO DE NÚMEROS
+# ------------------------------------------
+# Decimales (:.Nf donde N es la cantidad de decimales)
+numero_pi = 3.14159265
+print(f"Pi con 2 decimales: {numero_pi:.2f}")
+
+# Separador de miles para números grandes (:,)
+poblacion = 3456712
+print(f"Población: {poblacion:,}")
+
+# Porcentajes (:.N% multiplica por 100 y agrega el signo %)
+# Nota: Evita dejar espacios entre los dos puntos y el punto (ej. :.1%)
+porcentaje = 0.85
+print(f"Porcentaje de aprobación: {porcentaje:.1%}")
+
+
+# ------------------------------------------
+# 3. ANCHO Y ALINEACIÓN DE TEXTO
+# ------------------------------------------
+# Útil para imprimir datos en columnas ordenadas
+nombre = "Liza"
+edad = 32
+
+# Alineación a la derecha (:>N)
+print(f"{nombre:>10} tiene {edad} años")
+
+# Alineación a la izquierda (:<N)
+print(f"{nombre:<10} tiene {edad} años")
+
+# Alineación centrada (:^N)
+print(f"{nombre:^10} tiene {edad} años")
